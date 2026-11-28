@@ -14,6 +14,7 @@ public class PlayerController : MonoBehaviour
 
     [field: SerializeField]
     public Vector3 theatreLocation = new Vector3(0,0,0);
+    public Transform theatreTeleportPoint;
 
     public Vector3 buttonLocation = new Vector3(0,0,0);
 

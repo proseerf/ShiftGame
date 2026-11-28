@@ -135,7 +135,23 @@ public class ShapeShiftedPlayer : MonoBehaviour
             if(playerController.TeleportRequested == 1)
             {
                 playerController.buttonLocation = transform.position;
-                transform.position = playerController.theatreLocation;
+
+                // account for object's with pivot away from centre
+                Collider col = GetComponent<Collider>();
+                Vector3 pivotToCentre = col.bounds.center - transform.position;
+
+                Vector3 target = playerController.theatreLocation;
+                if (playerController.theatreTeleportPoint != null)
+                {
+                    target = playerController.theatreTeleportPoint.position;
+                }
+
+                transform.position = target - pivotToCentre;
+
+                // remove momentum
+                Rigidbody body = GetComponent<Rigidbody>();
+                body.linearVelocity = Vector3.zero;
+                body.angularVelocity = Vector3.zero;
                 if(playerController.tutorialLogic != null)
                 {
                     playerController.tutorialLogic.howToNavigateTheatre();

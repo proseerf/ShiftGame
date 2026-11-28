@@ -106,13 +106,13 @@ public class TutorialLogic : MonoBehaviour
 
     private void howToWin()
     {
-        textBox.text = "Your Goal is to cover all of the shapes in the screen Try orienting and sizing yourself to cover one of the holes here";
+        textBox.text = "Your Goal is to cover all of the white/empty space in the screen. \n Try orienting and sizing yourself to cover one of the circles";
         tutorialStep = 6;
     }
 
     private void howToWinContinued()
     {
-        textBox.text = "Go back and complete the shape to finish the tutorial";
+        textBox.text = "Some levels may requrire you to go and find another object, you can always pres \"TAB\" to go backstage!";
     }
 
     private void howToDuplicate()
