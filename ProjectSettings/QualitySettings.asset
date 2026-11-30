@@ -102,7 +102,7 @@ QualitySettings:
     asyncUploadBufferSize: 16
     asyncUploadPersistentBuffer: 1
     resolutionScalingFixedDPIFactor: 1
-    customRenderPipeline: {fileID: 11400000, guid: a0a858247366c9245b86b300c153ec2d, type: 2}
+    customRenderPipeline: {fileID: 11400000, guid: 5e6cbd92db86f4b18aec3ed561671858, type: 2}
     terrainQualityOverrides: 0
     terrainPixelError: 1
     terrainDetailDensityScale: 1
@@ -116,7 +116,6 @@ QualitySettings:
     - Android
     - iPhone
     - tvOS
-    - WebGL
     - Nintendo Switch
     - Nintendo Switch 2
   m_TextureMipmapLimitGroupNames: []
