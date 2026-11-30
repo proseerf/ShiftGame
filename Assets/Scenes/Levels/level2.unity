@@ -1472,6 +1472,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: LevelBase
       objectReference: {fileID: 0}
+    - target: {fileID: 1793101737321705732, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b758e277ead0482da6f6982d20f53b31, type: 2}
+    - target: {fileID: 7891473966786981951, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b758e277ead0482da6f6982d20f53b31, type: 2}
     - target: {fileID: 2941110257174567395, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
       propertyPath: m_Materials.Array.size
       value: 4
