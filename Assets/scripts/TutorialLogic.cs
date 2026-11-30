@@ -117,7 +117,7 @@ public class TutorialLogic : MonoBehaviour
 
     private void howToDuplicate()
     {
-        textBox.text = "Press \"X\" to leave a body double in the shadows.\nPress C to remove the most recent copy";
+        textBox.text = "Press \"X\" to leave a body double in the shadows.\nPress \"C\" to remove the most recent copy";
         tutorialStep = 7;
     }
 
