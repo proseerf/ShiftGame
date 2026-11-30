@@ -1547,6 +1547,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -21.2
       objectReference: {fileID: 0}
+    - target: {fileID: 7107237759083812225, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
+      propertyPath: sceneToLoad
+      value: level3
+      objectReference: {fileID: 0}
     - target: {fileID: 7891473966786981951, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

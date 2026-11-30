@@ -1888,6 +1888,10 @@ PrefabInstance:
       propertyPath: tutorialLogic
       value: 
       objectReference: {fileID: 1234575019}
+    - target: {fileID: 7107237759083812225, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
+      propertyPath: sceneToLoad
+      value: level1
+      objectReference: {fileID: 0}
     - target: {fileID: 7877843476272866694, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
       propertyPath: m_LocalPosition.z
       value: -7.2572002

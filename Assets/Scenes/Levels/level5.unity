@@ -4649,6 +4649,10 @@ PrefabInstance:
       propertyPath: copyLimit
       value: 15
       objectReference: {fileID: 0}
+    - target: {fileID: 7107237759083812225, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
+      propertyPath: sceneToLoad
+      value: MainMenu
+      objectReference: {fileID: 0}
     - target: {fileID: 8468360686514090924, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
