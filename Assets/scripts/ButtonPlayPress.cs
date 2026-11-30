@@ -29,7 +29,7 @@ public class ButtonPlayPress : MonoBehaviour
         }
         if(mainMenu != null)
         {
-            mainMenu.SetActive(false);
+            mainMenu.SetActive(!onOff);
         }
     }
 
