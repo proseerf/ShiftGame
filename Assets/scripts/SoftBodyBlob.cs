@@ -58,6 +58,10 @@ public class SoftBodyBlob : MonoBehaviour
     [Header("Tutorial")]
     [SerializeField] private TutorialLogic tutorialLogic;
 
+
+
+    private int delayTutorialFreeze = 0;
+
     void Start()
     {
         // Make text disappear
@@ -81,6 +85,12 @@ public class SoftBodyBlob : MonoBehaviour
         if (positions == null) return;
 
         float dt = Time.fixedDeltaTime;
+
+        if(delayTutorialFreeze == 1)
+        {
+            tutorialLogic.howToCopy();
+        }
+        delayTutorialFreeze--;
 
         // Integrate particle movement
         for (int i = 0; i < positions.Length; i++)
@@ -517,7 +527,7 @@ public class SoftBodyBlob : MonoBehaviour
 
                 if((tutorialLogic != null) && (playerController.tutorialStep == 2))
                 {
-                    tutorialLogic.howToCopy();
+                    delayTutorialFreeze = 7;
                     playerController.tutorialStep = 4;
                 }
 

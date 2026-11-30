@@ -39,7 +39,7 @@ public class TutorialLogic : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.R) && tutorialStep == 3)
         {
             pauseMenu.Resume();
-            textBox.text = "Nice! \n Morph back into the cylinder prop and head over to the stage.";
+            textBox.text = "Nice! \n Morph back into a prop and head over to the stage.";
             reformed = true;
         }
         if(Input.GetMouseButton(1) && (tutorialStep == 4))
@@ -73,7 +73,7 @@ public class TutorialLogic : MonoBehaviour
     }
 
     public void howToCopy()
-    {     
+    {
         //Pause phsyics
         pauseMenu.Pause();
         //Show copy explantion
@@ -92,7 +92,7 @@ public class TutorialLogic : MonoBehaviour
         if (onRug)
             textBox.text = "Press \"TAB\" to go to the audience's view.";
         else
-            textBox.text = "Nice! \n Morph back into the cylinder prop and head over to the stage.";
+            textBox.text = "Nice! \n Morph back into a prop and head over to the stage.";
     }
 
     public void howToNavigateTheatre()
@@ -112,7 +112,7 @@ public class TutorialLogic : MonoBehaviour
 
     private void howToWinContinued()
     {
-        textBox.text = "Some levels may requrire you to go and find another object, you can always pres \"TAB\" to go backstage!";
+        textBox.text = "Some levels may requrire you to go and find another object, you can always press \"TAB\" to go backstage!";
     }
 
     private void howToDuplicate()

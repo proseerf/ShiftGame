@@ -110,6 +110,9 @@ public class PlayerController : MonoBehaviour
 
     public void CreateStaticCopy(GameObject argGameObject, Transform argTransform)
     {
+        Collider collider = argGameObject.GetComponent<Collider>();
+        collider.enabled = false;
+
         if(staticCopies.Count >= copyLimit)
         {
             return;
@@ -145,6 +148,7 @@ public class PlayerController : MonoBehaviour
         CloneRequested = false;
 
         staticCopies.Push(copy);
+        collider.enabled = true;
     }
 
     public void DestroyStaticCopy()
