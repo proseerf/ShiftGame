@@ -1,7 +1,7 @@
 fileFormatVersion: 2
-guid: 245c42f293187ff4583223e5612cc2a9
+guid: 19b20138759353d43872d5a49181b116
 ModelImporter:
-  serializedVersion: 24501
+  serializedVersion: 24600
   internalIDToNameTable: []
   externalObjects: {}
   materials:
@@ -39,6 +39,8 @@ ModelImporter:
     addColliders: 0
     useSRGBMaterialColor: 1
     sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
     importPhysicalCameras: 1
     importVisibility: 1
     importBlendShapes: 1
@@ -104,7 +106,7 @@ ModelImporter:
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 1
+  avatarSetup: 0
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0
@@ -112,10 +114,3 @@ ModelImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 397878
-  packageName: Pixit3D - Fish Free Pack
-  packageVersion: 1.0
-  assetPath: Assets/PixitGames/Pixit3D/PixitUnderseaCollection/LowPolyFishFree/Models/Seahorse_Rigged_Unity.fbx
-  uploadId: 989130
