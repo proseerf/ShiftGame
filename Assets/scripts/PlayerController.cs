@@ -166,6 +166,9 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
+        camera2.GetComponent<AudioSource>().volume = GameSettings.GetVolume();
+        Debug.Log(GameSettings.GetVolume());
+
         if(Input.GetKeyDown(KeyCode.X) && inSubmissionRoom)
         {
             CloneRequested = true;
@@ -258,6 +261,15 @@ public class PlayerController : MonoBehaviour
     {
         camera1.enabled = !camera1.enabled;
         camera2.enabled = !camera2.enabled;
+        if (camera2.enabled)
+        {
+            camera2.GetComponent<AudioSource>().spatialBlend = 0.5f;
+        }
+        else
+        {
+            camera2.GetComponent<AudioSource>().spatialBlend = 1f;
+        }
+        
     }
 
     void goToTheatreDisplay()
