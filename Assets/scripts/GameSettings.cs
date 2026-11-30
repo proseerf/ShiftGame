@@ -26,12 +26,12 @@ public class GameSettings : MonoBehaviour
 
     public static float GetVolume()
     {
-        return PlayerPrefs.GetFloat("MouseSensitivityY", 1f);
+        return PlayerPrefs.GetFloat("Volume", 1f);
     }
 
     public static void SetVolume(float newValue)
     {
-        PlayerPrefs.SetFloat("MouseSensitivityY", newValue);
+        PlayerPrefs.SetFloat("Volume", newValue);
         PlayerPrefs.Save();
     }
 }

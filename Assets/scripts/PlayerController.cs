@@ -168,7 +168,6 @@ public class PlayerController : MonoBehaviour
         }
 
         camera2.GetComponent<AudioSource>().volume = GameSettings.GetVolume();
-        Debug.Log(GameSettings.GetVolume());
 
         if(Input.GetKeyDown(KeyCode.X) && inSubmissionRoom)
         {
