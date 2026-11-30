@@ -10,6 +10,12 @@ public class WinMenu : MonoBehaviour
 
     public TextMeshProUGUI scoreText;
 
+    public AudioSource audioSource;
+    public AudioClip soundEffect;
+    public AudioClip soundEffect2;
+
+    private bool AudioPlayed = false;
+
     GameObject returnTo;
 
     public bool IsOpen
@@ -30,6 +36,12 @@ public class WinMenu : MonoBehaviour
             returnTo.SetActive(false);
 
         winPanel.SetActive(true);
+        if (!AudioPlayed)
+        {
+            AudioPlayed = true;
+            audioSource.PlayOneShot(soundEffect);
+            audioSource.PlayOneShot(soundEffect2);
+        }
 
         SetWinText(percentage);
     }
