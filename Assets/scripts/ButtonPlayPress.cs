@@ -6,6 +6,9 @@ public class ButtonPlayPress : MonoBehaviour
 
     [SerializeField] string sceneToLoad = "SampleScene";
 
+    public GameObject levelSelect = null;
+    public GameObject mainMenu = null;
+
     public void PlayGame()
     {
         if(sceneToLoad == "this")
@@ -15,6 +18,18 @@ public class ButtonPlayPress : MonoBehaviour
         else
         {
             SceneManager.LoadScene(sceneToLoad);
+        }
+    }
+
+    public void ToggleLevelSelect(bool onOff)
+    {
+        if(levelSelect != null)
+        {
+            levelSelect.SetActive(onOff);
+        }
+        if(mainMenu != null)
+        {
+            mainMenu.SetActive(false);
         }
     }
 

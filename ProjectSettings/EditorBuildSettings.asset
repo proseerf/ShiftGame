@@ -23,5 +23,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SceneTemplate.unity
     guid: 1234ee70948640d4ab01991bf57ed1a9
+  - enabled: 1
+    path: Assets/Scenes/Levels/Tutorial.unity
+    guid: 77ed0ae70cd502a409d99ff3427db244
+  - enabled: 1
+    path: Assets/Scenes/Levels/level2.unity
+    guid: 9d5df2f7e769b464881167ee18ee3789
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
