@@ -126,7 +126,7 @@ public class SubmissionLogicScript : MonoBehaviour
         setPenaltyText(penPercent);
 
 
-        if(matchPercentage >= winPercent)
+        if(matchPercentage >= winPercent && !finished)
         {
             WinLevel(Convert.ToInt32(Math.Ceiling(matchPercentage)));
         }

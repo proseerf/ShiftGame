@@ -1,7 +1,7 @@
 fileFormatVersion: 2
-guid: df359c8978af50d4e9cdbccc8fd1d6df
+guid: a7b6a682cdcbef246bb1d306eb3024b9
 ModelImporter:
-  serializedVersion: 24501
+  serializedVersion: 24600
   internalIDToNameTable: []
   externalObjects: {}
   materials:
@@ -39,6 +39,8 @@ ModelImporter:
     addColliders: 0
     useSRGBMaterialColor: 1
     sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
     importPhysicalCameras: 1
     importVisibility: 1
     importBlendShapes: 1
@@ -104,7 +106,7 @@ ModelImporter:
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 1
+  avatarSetup: 0
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0
@@ -112,10 +114,3 @@ ModelImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 397878
-  packageName: Pixit3D - Fish Free Pack
-  packageVersion: 1.0
-  assetPath: Assets/PixitGames/Pixit3D/PixitUnderseaCollection/LowPolyFishFree/Models/SeaShell_Static_Unity.fbx
-  uploadId: 989130
