@@ -6,6 +6,7 @@ public class SettingsMenu : MonoBehaviour
     public GameObject settingsPanel;
     public Slider sensitivityXSlider;
     public Slider sensitivityYSlider;
+    public Slider sensitivityVolumeSlider;
 
     GameObject returnTo;
 
@@ -21,9 +22,11 @@ public class SettingsMenu : MonoBehaviour
 
         sensitivityXSlider.value = GameSettings.GetSensitivityX();
         sensitivityYSlider.value = GameSettings.GetSensitivityY();
+        sensitivityVolumeSlider.value = GameSettings.GetVolume();
 
         sensitivityXSlider.onValueChanged.AddListener(GameSettings.SetSensitivityX);
         sensitivityYSlider.onValueChanged.AddListener(GameSettings.SetSensitivityY);
+        sensitivityVolumeSlider.onValueChanged.AddListener(GameSettings.SetVolume);
     }
 
     public void Open(GameObject from)
