@@ -58,7 +58,7 @@ public class TutorialLogic : MonoBehaviour
                 howToWin();
             }
         }
-        if((submissionLogic.matchPercentage > 40) && (tutorialStep == 6))
+        if((submissionLogic.matchPercentage > 25) && (tutorialStep == 6))
         {
             howToDuplicate();
         }
