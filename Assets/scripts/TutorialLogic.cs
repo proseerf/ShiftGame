@@ -43,14 +43,8 @@ public class TutorialLogic : MonoBehaviour
             reformed = true;
         }
         if(tutorialStep == 4)
-                howToWin();
-        if((Input.mouseScrollDelta.y != 0) && (tutorialStep == 4))
         {
-            scroll = true;
-            if(rightClick)
-            {
-                howToWin();
-            }
+            howToWin();
         }
         if((submissionLogic.matchPercentage > 25) && (tutorialStep == 6))
         {
