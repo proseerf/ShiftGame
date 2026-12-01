@@ -6214,7 +6214,13 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 5510159559297860157, guid: 3c8c06b0165bfd748b229843601a60f2, type: 3}
+    - {fileID: 8467074441617073935, guid: 3c8c06b0165bfd748b229843601a60f2, type: 3}
+    - {fileID: -9138031168330292759, guid: 3c8c06b0165bfd748b229843601a60f2, type: 3}
+    - {fileID: 1479130775493631213, guid: 3c8c06b0165bfd748b229843601a60f2, type: 3}
+    - {fileID: 600326994728324110, guid: 3c8c06b0165bfd748b229843601a60f2, type: 3}
+    - {fileID: 1304244610014649403, guid: 3c8c06b0165bfd748b229843601a60f2, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: -5645937942226959685, guid: 3c8c06b0165bfd748b229843601a60f2, type: 3}
