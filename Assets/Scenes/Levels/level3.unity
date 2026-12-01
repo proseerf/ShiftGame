@@ -2305,6 +2305,10 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4390602799089486062, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
+      propertyPath: overspillPenalty
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4945220185738668506, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0

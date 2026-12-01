@@ -4013,6 +4013,10 @@ PrefabInstance:
       value: LevelBase
       objectReference: {fileID: 0}
     - target: {fileID: 4390602799089486062, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
+      propertyPath: winPercent
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 4390602799089486062, guid: 94a141ce17f338b41b4b74440eb3e4d2, type: 3}
       propertyPath: overspillPenalty
       value: 0.5
       objectReference: {fileID: 0}
