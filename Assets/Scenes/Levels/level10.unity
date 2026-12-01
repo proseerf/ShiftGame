@@ -148,7 +148,7 @@ Transform:
   m_GameObject: {fileID: 24710533}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.14714386, w: 0.9891151}
-  m_LocalPosition: {x: 10.35, y: 4.06, z: -15.24}
+  m_LocalPosition: {x: 14.93, y: 3.21, z: 7.97}
   m_LocalScale: {x: 0.73483, y: 0.73483, z: 0.73483}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -202,7 +202,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: c56f527f7b470af49ac97ad65c27b760, type: 2}
+  - {fileID: 6129066856982847752, guid: da0cd7059a701b34c84d9d766f7b8e11, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -414,7 +414,7 @@ PrefabInstance:
     - target: {fileID: -2420664314581436488, guid: 63a60ed1c844727409dd25d6e92944b2, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: -876546973899608171, guid: 064dd3b9c17359c4c85e8135eed74e6f, type: 3}
+      objectReference: {fileID: 2100000, guid: c4409d67b6b33934d9a8e91b8ef356db, type: 2}
     - target: {fileID: -1349621105769688447, guid: 63a60ed1c844727409dd25d6e92944b2, type: 3}
       propertyPath: m_Name
       value: donut
@@ -639,7 +639,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -876546973899608171, guid: 064dd3b9c17359c4c85e8135eed74e6f, type: 3}
+  - {fileID: 2100000, guid: c4409d67b6b33934d9a8e91b8ef356db, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -816,7 +816,7 @@ PrefabInstance:
     - target: {fileID: 8899011854779857509, guid: a7a7b1fc86bf9f845b8a864d4426593f, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c4409d67b6b33934d9a8e91b8ef356db, type: 2}
+      objectReference: {fileID: 2100000, guid: e1c5a8168e3328040a730d2520ad74bd, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1020,6 +1020,18 @@ PrefabInstance:
     - target: {fileID: -1349621105769688447, guid: 63a60ed1c844727409dd25d6e92944b2, type: 3}
       propertyPath: m_TagString
       value: copyable
+      objectReference: {fileID: 0}
+    - target: {fileID: 1882326795147032099, guid: 63a60ed1c844727409dd25d6e92944b2, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1882326795147032099, guid: 63a60ed1c844727409dd25d6e92944b2, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1882326795147032099, guid: 63a60ed1c844727409dd25d6e92944b2, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 1882326795147032099, guid: 63a60ed1c844727409dd25d6e92944b2, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1382,7 +1394,7 @@ PrefabInstance:
     - target: {fileID: 8899011854779857509, guid: a7a7b1fc86bf9f845b8a864d4426593f, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c4409d67b6b33934d9a8e91b8ef356db, type: 2}
+      objectReference: {fileID: 2100000, guid: a9e139618b20ffb41ac419fad6698af6, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1422,13 +1434,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1314355614}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.10170268, y: 0.6836549, z: -0.10633857, w: 0.7148179}
-  m_LocalPosition: {x: 15.28, y: 3.36, z: -18.42}
+  m_LocalRotation: {x: -0.25054064, y: 0.69068265, z: 0.040613808, w: 0.67715394}
+  m_LocalPosition: {x: 16.7, y: 6.21, z: -4.669999}
   m_LocalScale: {x: 0.73483, y: 0.73483, z: 0.73483}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1234575018}
-  m_LocalEulerAnglesHint: {x: 0, y: 87.447, z: -16.923}
+  m_LocalEulerAnglesHint: {x: -23.292, y: 94.973, z: -18.476}
 --- !u!136 &1314355616
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -1477,7 +1489,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: c56f527f7b470af49ac97ad65c27b760, type: 2}
+  - {fileID: 2100000, guid: a2f9017d12de70c4fbbb881584d887e1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1873,7 +1885,7 @@ PrefabInstance:
     - target: {fileID: 8899011854779857509, guid: a7a7b1fc86bf9f845b8a864d4426593f, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c4409d67b6b33934d9a8e91b8ef356db, type: 2}
+      objectReference: {fileID: 2100000, guid: 003e6dd4fd079bc48874bfedd534a72e, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2159,7 +2171,7 @@ PrefabInstance:
     - target: {fileID: 8899011854779857509, guid: a7a7b1fc86bf9f845b8a864d4426593f, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: -876546973899608171, guid: 064dd3b9c17359c4c85e8135eed74e6f, type: 3}
+      objectReference: {fileID: 2100000, guid: c4409d67b6b33934d9a8e91b8ef356db, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
