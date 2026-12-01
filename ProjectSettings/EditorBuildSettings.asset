@@ -27,13 +27,13 @@ EditorBuildSettings:
     path: Assets/Scenes/Levels/Tutorial.unity
     guid: 77ed0ae70cd502a409d99ff3427db244
   - enabled: 1
-    path: Assets/Scenes/Levels/level2.unity
+    path: Assets/Scenes/Levels/level4.unity
     guid: 9d5df2f7e769b464881167ee18ee3789
   - enabled: 1
-    path: Assets/Scenes/Levels/level10.unity
+    path: Assets/Scenes/Levels/level3.unity
     guid: 1187e4c9eb1d22345810c267f8e09a76
   - enabled: 1
-    path: Assets/Scenes/Levels/level3.unity
+    path: Assets/Scenes/Levels/level2.unity
     guid: ca04d59741c2f094194622a59125b85f
   - enabled: 1
     path: Assets/Scenes/Levels/level1.unity
