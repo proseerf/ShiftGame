@@ -669,7 +669,7 @@ Camera:
     width: 1
     height: 1
   near clip plane: 0.3
-  far clip plane: 15
+  far clip plane: 18
   field of view: 60
   orthographic: 1
   orthographic size: 6
@@ -3133,7 +3133,7 @@ Transform:
   m_GameObject: {fileID: 5536778646169121049}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071065, y: -0, z: -0, w: 0.7071071}
-  m_LocalPosition: {x: 6.69035, y: 1.27, z: 5.5432796}
+  m_LocalPosition: {x: 6.69035, y: 1.27, z: 3.23}
   m_LocalScale: {x: 0.55423, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4357,8 +4357,8 @@ Transform:
   m_GameObject: {fileID: 7064075346645770705}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 2.2624261, y: -0.7, z: -17.61}
-  m_LocalScale: {x: 8.716384, y: 3.7992, z: 5.510429}
+  m_LocalPosition: {x: 2.2624261, y: -0.7, z: -18.76}
+  m_LocalScale: {x: 8.716384, y: 3.7992, z: 8.386872}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1029655496295644422}
@@ -6570,11 +6570,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 99246480850444281, guid: 3916e9479c08b724d8688946238e30cf, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 764677784465928529, guid: 3916e9479c08b724d8688946238e30cf, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3478400166028445071, guid: 3916e9479c08b724d8688946238e30cf, type: 3}
       propertyPath: m_AnchorMax.y
@@ -6582,11 +6582,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6101967811153520846, guid: 3916e9479c08b724d8688946238e30cf, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7891411576276102911, guid: 3916e9479c08b724d8688946238e30cf, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7969112743181135972, guid: 3916e9479c08b724d8688946238e30cf, type: 3}
       propertyPath: m_Name
