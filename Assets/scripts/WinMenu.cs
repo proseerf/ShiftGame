@@ -35,8 +35,8 @@ public class WinMenu : MonoBehaviour
 
         winPanel.SetActive(true);
         
-        audioSource.PlayOneShot(soundEffect);
-        audioSource.PlayOneShot(soundEffect2);
+        audioSource.PlayOneShot(soundEffect, GameSettings.GetVolume());
+        audioSource.PlayOneShot(soundEffect2, GameSettings.GetVolume());
 
 
         SetWinText(percentage);
