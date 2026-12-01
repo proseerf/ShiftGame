@@ -15,12 +15,15 @@ public class SubmissionLogicScript : MonoBehaviour
     [Range(0.5f, 1.5f)]public float scoreAdjustemnt = 1.1f;
 
     [Range(0, 100)] public int winPercent = 90;
+    private int penPercent = 0;
+    private float fillPercent = 0;
 
     private Texture2D tempGoal; 
     private Texture2D tempShadow;
 
     public TextMeshProUGUI winPercentText;
     public TextMeshProUGUI penaltyPercentText;
+    public TextMeshProUGUI infoText;
 
     public Camera viewCamera;
     public GameObject scoreUI;
@@ -105,7 +108,6 @@ public class SubmissionLogicScript : MonoBehaviour
             }
         }
         
-        int penPercent = 0;
 
         // 4. Calculate final score using the formula
         if (totalGoalPixels > 0)
@@ -113,17 +115,17 @@ public class SubmissionLogicScript : MonoBehaviour
             float penaltyScore = Mathf.Clamp01((overspillPixels * overspillPenalty) / totalGoalPixels);
             penPercent = Convert.ToInt32(Math.Floor(penaltyScore * 100));
             
-            float score = (float) (matchingPixels * scoreAdjustemnt)/ totalGoalPixels;
-            score = Mathf.Clamp01(score);
+            fillPercent = (float) (matchingPixels * scoreAdjustemnt)/ totalGoalPixels;
+            fillPercent = Mathf.Clamp01(fillPercent);
+            fillPercent *= 100;
 
-            score -= penaltyScore;
-            score = Mathf.Clamp01(score);
+            float score = fillPercent - (penaltyScore * 100);
+            score = Mathf.Clamp01(score / 100) * 100;
 
-            matchPercentage = score * 100;
+            matchPercentage = score;
         }
 
-        setWinPercentText(Convert.ToInt32(Math.Ceiling(matchPercentage)));
-        setPenaltyText(penPercent);
+        setWinPercentText();
 
 
         if(matchPercentage >= winPercent && !finished)
@@ -160,61 +162,12 @@ public class SubmissionLogicScript : MonoBehaviour
 #endif
     }
 
-    private string getUIPercentText(int percentage)
-    {
-        return "Shadow Coverage: " + percentage + "%";
-    }
 
-    private void setWinPercentText(int percentage)
+    private void setWinPercentText()
     {
-        if(percentage >= winPercent)
-        {
-            winPercentText.text = getUIPercentText(percentage);
-            winPercentText.color = Color.green;
-        }
-        else if (percentage >= (winPercent - 10))
-        {
-            winPercentText.text = getUIPercentText(percentage);
-            winPercentText.color = Color.greenYellow;
-        }
-        else if (percentage >= (winPercent - 20))
-        {
-            winPercentText.text = getUIPercentText(percentage);
-            winPercentText.color = Color.yellow;
-        }
-        else
-        {
-            winPercentText.text = getUIPercentText(percentage);
-            winPercentText.color = Color.orange;
-        }
-    }
-
-    private string getUIPenPercentText(int percentage)
-    {
-        return "Overfill Penalty: " + percentage + "%";
-    }
-
-    private void setPenaltyText(int percentage)
-    {
-        if(percentage == 0)
-        {
-            penaltyPercentText.text = "";
-        }
-        else if (percentage < 5)
-        {
-            penaltyPercentText.text = getUIPenPercentText(percentage);
-            penaltyPercentText.color = Color.orange;
-        }
-        else if (percentage < 10)
-        {
-            penaltyPercentText.text = getUIPenPercentText(percentage);
-            penaltyPercentText.color = Color.orangeRed;
-        }
-        else
-        {
-            penaltyPercentText.text = getUIPenPercentText(percentage);
-            penaltyPercentText.color = Color.red;
-        }
+        winPercentText.text = "Filled: " + (int)fillPercent + "%";
+        penaltyPercentText.text = "Overspill: " + (int)penPercent + "%";
+        infoText.text = "To Win: " + (int)winPercent + "\nCurrent Score: " + (int)matchPercentage + "%";
     }
 
     private void WinLevel(int percentage)
