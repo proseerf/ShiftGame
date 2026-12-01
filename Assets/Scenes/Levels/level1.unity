@@ -908,6 +908,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: donut
       objectReference: {fileID: 0}
+    - target: {fileID: -1349621105769688447, guid: 63a60ed1c844727409dd25d6e92944b2, type: 3}
+      propertyPath: m_TagString
+      value: copyable
+      objectReference: {fileID: 0}
     - target: {fileID: 1882326795147032099, guid: 63a60ed1c844727409dd25d6e92944b2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.75966
