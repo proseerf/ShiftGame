@@ -42,14 +42,8 @@ public class TutorialLogic : MonoBehaviour
             textBox.text = "Nice! \n Morph back into a prop and head over to the stage.";
             reformed = true;
         }
-        if(Input.GetMouseButton(1) && (tutorialStep == 4))
-        {
-            rightClick = true;
-            if(scroll)
-            {
+        if(tutorialStep == 4)
                 howToWin();
-            }
-        }
         if((Input.mouseScrollDelta.y != 0) && (tutorialStep == 4))
         {
             scroll = true;
@@ -99,20 +93,20 @@ public class TutorialLogic : MonoBehaviour
     {
         if(tutorialStep == 3 && reformed)
         {
-            textBox.text = "Use \"WASD\" to move Up/Down/Left/Right\nHold right click and move the mouse to rotate\nAnd use the scroll wheel to change size";
+            textBox.text = "Your Goal is to cover all of the white/empty space in the screen. \n\n Rotate and size yourself to cover one of the white circles \n\n \"WASD\": move Up/Down/Left/Right\n Hold right click + move mouse: rotate\n Scroll wheel: change size";
             tutorialStep = 4;
         }
     }
 
     private void howToWin()
     {
-        textBox.text = "Your Goal is to cover all of the white/empty space in the screen. \n Try orienting and sizing yourself to cover one of the circles";
+            textBox.text = "Your Goal is to cover all of the white/empty space in the screen. \n\n Try orienting and sizing yourself to cover one of the circles \n\n Use \"WASD\" to move Up/Down/Left/Right\n Hold right click and move the mouse to rotate\n Wse the scroll wheel to change size";
         tutorialStep = 6;
     }
 
     private void howToWinContinued()
     {
-        textBox.text = "Some levels may requrire you to go and find another object, you can always press \"TAB\" to go backstage!";
+        textBox.text = "Awesome, you can now move to cast a new shadow on the scene. Try to fill the whole of the whitespace! \n\n Some levels may require you to go and find another object, you can always press \"TAB\" to return to the backstage!";
     }
 
     private void howToDuplicate()
