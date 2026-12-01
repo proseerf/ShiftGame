@@ -153,9 +153,12 @@ public class PlayerController : MonoBehaviour
 
     public void DestroyStaticCopy()
     {
-        GameObject lastCopy = staticCopies.Pop();
-        Destroy(lastCopy);
-        RemoveCloneRequested = false;
+        if(staticCopies.Count > 0)
+        {
+            GameObject lastCopy = staticCopies.Pop();
+            Destroy(lastCopy);
+            RemoveCloneRequested = false;
+        }
     }
 
     void Update()
